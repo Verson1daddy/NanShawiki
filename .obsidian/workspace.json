@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "7ccb9c8f9acd0b58",
+    "type": "split",
+    "children": [
+      {
+        "id": "dcc83b144589c89f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe741c38dba011a9",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "446b41f8a6b39346",
+    "type": "split",
+    "children": [
+      {
+        "id": "3453a8fb8e9aca7c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5b2ebcc205db5ab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "f9470cf61258273c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "98dc2e5c0333e8cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ee9d23d7fa71324c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5972be427c911495",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd34ba41babf38a5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "5fa7efca54eb7d65",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b0da36a6d9643e56",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "e4891f0d37bee24d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "5f1be2cd16050a05",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "fe741c38dba011a9",
+  "lastOpenFiles": [
+    "05_技术/车路协同.md",
+    "05_技术/自动驾驶.md",
+    "04_园区与平台/龙穴造船基地.md",
+    "04_园区与平台/明珠科学园.md",
+    "04_园区与平台/庆盛枢纽区块.md",
+    "04_园区与平台/广州南沙综合保税区.md",
+    "04_园区与平台/广东医谷.md",
+    "04_园区与平台/南沙集成电路产业园.md",
+    "04_园区与平台/南沙科学城.md",
+    "04_园区与平台/南沙港区.md",
+    "04_园区与平台/南沙汽车产业基地.md",
+    "04_园区与平台/南沙国际金融岛.md",
+    "03_政策/跨境金融创新政策.md",
+    "03_政策/生物医药创新支持政策.md",
+    "03_政策/物流与供应链便利化政策.md",
+    "03_政策/智能网联汽车示范政策.md",
+    "03_政策/新能源与储能支持政策.md",
+    "03_政策/南沙产业扶持政策.md",
+    "03_政策/低空经济应用场景政策.md",
+    "02_企业/龙沙制药.md",
+    "02_企业/芯粤能.md",
+    "02_企业/粤芯半导体.md",
+    "02_企业/粤港澳大湾区精准医学研究院.md",
+    "02_企业/百济神州.md",
+    "02_企业/文远知行.md",
+    "02_企业/广汽丰田.md",
+    "scripts/__pycache__/search_wiki.cpython-312.pyc",
+    "scripts/__pycache__/validate_phase3_report.cpython-312.pyc",
+    "scripts/__pycache__/generate_daily_report.cpython-312.pyc",
+    "scripts/__pycache__/validate_phase2_search.cpython-312.pyc",
+    "scripts/__pycache__/build_memory_index.cpython-312.pyc",
+    "scripts/__pycache__",
+    "07_报告",
+    "scripts/validate_phase3_report.py",
+    "scripts/generate_daily_report.py",
+    "scripts/__pycache__/validate_phase2_ingest.cpython-312.pyc"
+  ]
+}
